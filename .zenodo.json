@@ -1,0 +1,31 @@
+{
+  "title": "US-Federal-Code-IBR-Audit: Deterministic 1 CFR Part 51 Incorporation by Reference Audit",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-28",
+  "description": "Deterministic, PYTHONHASHSEED-invariant audit of all 4,161 active eCFR sections referencing incorporation by reference (plus all 227,294 sections for retired GPO Access URLs), reusing ecfr_index.sqlite from US-Federal-Code-CrossRef-Audit v1.0.0 (DOI 10.5281/zenodo.25702980). Verified findings: 11 exact 5 U.S.C. 522(a) typos inside IBR clauses (6 Parts lacking any valid 552(a)), 11 5 U.S.C. 552 without '(a)' entries (incl. 16 CFR 1261.2), 15 raw dynamic-edition candidates reviewed under 1 CFR 51.1(f) (notably 43 CFR 3176.8 and 30 CFR 285.825), 158 pre-1970 mandatory SDO edition mentions (141 in Title 29 OSHA; 1950-1969, after removing 8 SAE J-1928/J-1942 standard-ID false positives), and 11 retired GPO Access URLs (incl. ecfr.gpoaccess.gov).",
+  "creators": [
+    {
+      "name": "Dupont, Xander",
+      "orcid": "0009-0007-6708-5642"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "eCFR",
+    "incorporation by reference",
+    "1 CFR part 51",
+    "administrative law",
+    "public access",
+    "standards",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25702980",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+cfr_title,part_num,cfr_sec,sdo,year,matched,heading
+10,50,50.55a,IEEE,1968,IEEE Std 279-1968,§ 50.55a Codes and standards.
+10,50,50.55a,IEEE,1968,IEEE Std 279-1968,§ 50.55a Codes and standards.
+10,50,50.55a,IEEE,1968,IEEE standard 279-1968,§ 50.55a Codes and standards.
+16,1505,1505.6,ANSI,1964,ANSI Standard C 96.1-1964,§ 1505.6 Performance.
+24,3280,3280.305,ASTM,1968,ASTM D781-1968,§ 3280.305 Structural design requirements.
+29,1910,1910.103,ANSI,1966,ANSI B31.3-1966,§ 1910.103 Hydrogen.
+29,1910,1910.103,ANSI,1966,ANSI B31.5-1966,§ 1910.103 Hydrogen.
+29,1910,1910.103,ANSI,1967,ANSI B31.1-1967,§ 1910.103 Hydrogen.
+29,1910,1910.103,ANSI,1967,ANSI B31.1-1967,§ 1910.103 Hydrogen.
+29,1910,1910.103,NFPA,1967,NFPA No. 496-1967,§ 1910.103 Hydrogen.
+29,1910,1910.103,NFPA,1969,NFPA No. 220-1969,§ 1910.103 Hydrogen.
+29,1910,1910.106,NFPA,1966,NFPA 385-1966,§ 1910.106 Flammable liquids.
+29,1910,1910.106,NFPA,1967,NFPA No. 36-1967,§ 1910.106 Flammable liquids.
+29,1910,1910.106,NFPA,1968,NFPA No. 80-1968,§ 1910.106 Flammable liquids.
+29,1910,1910.106,NFPA,1969,NFPA 251-1969,§ 1910.106 Flammable liquids.
+29,1910,1910.106,NFPA,1969,NFPA 251-1969,§ 1910.106 Flammable liquids.
+29,1910,1910.107,NFPA,1961,NFPA No. 91-1961,§ 1910.107 Spray finishing using flammable and combustible materials.
+29,1910,1910.107,NFPA,1969,NFPA 86A-1969,§ 1910.107 Spray finishing using flammable and combustible materials.
+29,1910,1910.107,NFPA,1969,NFPA No. 86A-1969,§ 1910.107 Spray finishing using flammable and combustible materials.
+29,1910,1910.109,NFPA,1968,NFPA 78-1968,§ 1910.109 Explosives and blasting agents.
+29,1910,1910.110,ASME,1950,ASME Code-1950,§ 1910.110 Storage and handling of liquefied petroleum gases.
+29,1910,1910.110,NFPA,1968,NFPA No. 59-1968,§ 1910.110 Storage and handling of liquefied petroleum gases.
+29,1910,1910.110,NFPA,1969,NFPA 505-1969,§ 1910.110 Storage and handling of liquefied petroleum gases.
+29,1910,1910.110,NFPA,1969,NFPA 54-1969,§ 1910.110 Storage and handling of liquefied petroleum gases.
+29,1910,1910.110,NFPA,1969,NFPA 54-1969,§ 1910.110 Storage and handling of liquefied petroleum gases.
+29,1910,1910.110,NFPA,1969,NFPA 54A-1969,§ 1910.110 Storage and handling of liquefied petroleum gases.
+29,1910,1910.124,NFPA,1966,NFPA 34-1966,§ 1910.124 General requirements for dipping and coating operations.
+29,1910,1910.125,NFPA,1969,NFPA 86A-1969,§ 1910.125 Additional requirements for dipping and coating operations that use f
+29,1910,1910.145,ANSI,1967,ANSI Z53.1-1967,§ 1910.145 Specifications for accident prevention signs and tags.
+29,1910,1910.145,ANSI,1967,ANSI Z53.1-1967,§ 1910.145 Specifications for accident prevention signs and tags.
+29,1910,1910.145,ANSI,1967,ANSI Z53.1-1967,§ 1910.145 Specifications for accident prevention signs and tags.
+29,1910,1910.178,ANSI,1969,ANSI B56.1-1969,§ 1910.178 Powered industrial trucks.
+29,1910,1910.178,ANSI,1969,ANSI B56.1-1969,§ 1910.178 Powered industrial trucks.
+29,1910,1910.178,NFPA,1969,NFPA No. 30-1969,§ 1910.178 Powered industrial trucks.
+29,1910,1910.178,NFPA,1969,NFPA No. 58-1969,§ 1910.178 Powered industrial trucks.
+29,1910,1910.179,ANSI,1967,ANSI B30.2.0-1967,§ 1910.179 Overhead and gantry cranes.
+29,1910,1910.180,ANSI,1968,ANSI B30.5-1968,§ 1910.180 Crawler locomotive and truck cranes.
+29,1910,1910.181,ANSI,1969,ANSI B30.6-1969,§ 1910.181 Derricks.
+29,1910,1910.184,ANSI,1968,ANSI G61.1-1968,§ 1910.184 Slings.
+29,1910,1910.218,ANSI,1957,ANSI B20.1-1957,§ 1910.218 Forging machines.
+29,1910,1910.218,ANSI,1967,ANSI B31.1.0-1967,§ 1910.218 Forging machines.
+29,1910,1910.218,ANSI,1967,ANSI B31.1.0-1967,§ 1910.218 Forging machines.
+29,1910,1910.219,ANSI,1965,ANSI A11.1-1965,§ 1910.219 Mechanical power-transmission apparatus.
+29,1910,1910.252,ANSI,1963,ANSI Z54.1-1963,§ 1910.252 General requirements.
+29,1910,1910.252,ANSI,1963,ANSI Z54.1-1963,§ 1910.252 General requirements.
+29,1910,1910.252,ANSI,1967,ANSI Z49.1-1967,§ 1910.252 General requirements.
+29,1910,1910.252,ANSI,1967,ANSI Z49.1-1967,§ 1910.252 General requirements.
+29,1910,1910.252,ANSI,1967,ANSI Z49.1-1967,§ 1910.252 General requirements.
+29,1910,1910.252,API,1968,API Std. 1104-1968,§ 1910.252 General requirements.
+29,1910,1910.253,ANSI,1956,ANSI A13.1-1956,§ 1910.253 Oxygen-fuel gas welding and cutting.
+29,1910,1910.253,ANSI,1965,ANSI B57.1-1965,§ 1910.253 Oxygen-fuel gas welding and cutting.
+29,1910,1910.253,NFPA,1965,NFPA No. 566-1965,§ 1910.253 Oxygen-fuel gas welding and cutting.
+29,1910,1910.253,NFPA,1965,NFPA No. 566-1965,§ 1910.253 Oxygen-fuel gas welding and cutting.
+29,1910,1910.254,ANSI,1956,ANSI C33.2-1956,§ 1910.254 Arc welding and cutting.
+29,1910,1910.261,ANSI,1968,ANSI Z35.1-1968,"§ 1910.261 Pulp, paper, and paperboard mills."
+29,1910,1910.263,NFPA,1959,NFPA 656-1959,§ 1910.263 Bakery equipment.
+29,1910,1910.263,NFPA,1967,NFPA 62-1967,§ 1910.263 Bakery equipment.
+29,1910,1910.265,NFPA,1968,NFPA No. 302-1968,§ 1910.265 Sawmills.
+29,1910,1910.268,ANSI,1969,ANSI A92.2-1969,§ 1910.268 Telecommunications.
+29,1910,1910.268,ANSI,1969,ANSI B30.6-1969,§ 1910.268 Telecommunications.
+29,1910,1910.6,ANSI,1967,ANSI Z41.1-1967,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,ANSI,1967,ANSI Z53.1-1967,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,ANSI,1968,ANSI G61.1-1968,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,ANSI,1968,ANSI Z35.1-1968,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,ANSI,1968,ANSI Z87.1-1968,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,ANSI,1969,ANSI Z88.2-1969,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,ANSI,1969,ANSI Z89.1-1969,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,API,1951,"API and the ASME, 1951 Ed",§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1954,NFPA 68-1954,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1959,NFPA 656-1959,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1961,NFPA 91-1961,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1962,NFPA 51B-1962,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1965,NFPA 566-1965,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1966,NFPA 34-1966,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1966,NFPA 385-1966,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1967,NFPA 36-1967,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1967,NFPA 496-1967,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1967,NFPA 62-1967,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1968,NFPA 302-1968,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1968,NFPA 59-1968,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1968,NFPA 78-1968,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1968,NFPA 80-1968,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1969,NFPA 251-1969,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1969,NFPA 33-1969,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1969,NFPA 505-1969,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1969,NFPA 54-1969,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1969,NFPA 54A-1969,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1969,NFPA 58-1969,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1969,NFPA 86A-1969,§ 1910.6 Incorporation by reference.
+29,1910,1910.6,NFPA,1969,NFPA 91-1969,§ 1910.6 Incorporation by reference.
+29,1910,1910.67,ANSI,1969,ANSI A92.2-1969,§ 1910.67 Vehicle-mounted elevating and rotating work platforms.
+29,1910,1910.67,ANSI,1969,ANSI A92.2-1969,§ 1910.67 Vehicle-mounted elevating and rotating work platforms.
+29,1910,1910.67,ANSI,1969,ANSI A92.2-1969,§ 1910.67 Vehicle-mounted elevating and rotating work platforms.
+29,1910,1910.67,ANSI,1969,ANSI A92.2-1969,§ 1910.67 Vehicle-mounted elevating and rotating work platforms.
+29,1910,1910.67,ANSI,1969,ANSI A92.2-1969,§ 1910.67 Vehicle-mounted elevating and rotating work platforms.
+29,1910,1910.67,ANSI,1969,ANSI A92.2-1969,§ 1910.67 Vehicle-mounted elevating and rotating work platforms.
+29,1910,1910.68,ANSI,1953,ANSI B15.1-1953,§ 1910.68 Manlifts.
+29,1910,1910.68,ANSI,1956,ANSI A14.3-1956,§ 1910.68 Manlifts.
+29,1910,1910.68,ANSI,1969,ANSI A90.1-1969,§ 1910.68 Manlifts.
+29,1910,1910.94,ANSI,1960,ANSI Z9.2-1960,§ 1910.94 Ventilation.
+29,1910,1910.94,ANSI,1960,ANSI Z9.2-1960,§ 1910.94 Ventilation.
+29,1910,1910.94,ANSI,1961,ANSI Z33.1-1961,§ 1910.94 Ventilation.
+29,1910,1910.94,NFPA,1954,NFPA 68-1954,§ 1910.94 Ventilation.
+29,1910,1910.94,NFPA,1961,NFPA 91-1961,§ 1910.94 Ventilation.
+29,1910,1910.94,NFPA,1969,NFPA No. 33-1969,§ 1910.94 Ventilation.
+29,1910,1910.97,ANSI,1967,ANSI Z53.1-1967,§ 1910.97 Nonionizing radiation.
+29,1915,1915.5,ANSI,1964,ANSI B7.1-1964,§ 1915.5 Incorporation by reference.
+29,1926,1926.1433,ANSI,1968,ANSI B30.5-1968,"§ 1926.1433 Design, construction and testing."
+29,1926,1926.155,NFPA,1969,NFPA 251-1969,§ 1926.155 Definitions applicable to this subpart.
+29,1926,1926.200,ANSI,1967,ANSI Z53.1-1967,§ 1926.200 Accident prevention signs and tags.
+29,1926,1926.200,ANSI,1968,ANSI Z35.1-1968,§ 1926.200 Accident prevention signs and tags.
+29,1926,1926.200,ANSI,1968,ANSI Z35.1-1968,§ 1926.200 Accident prevention signs and tags.
+29,1926,1926.200,ANSI,1968,ANSI Z35.1-1968,§ 1926.200 Accident prevention signs and tags.
+29,1926,1926.200,ANSI,1968,ANSI Z35.1-1968,§ 1926.200 Accident prevention signs and tags.
+29,1926,1926.200,ANSI,1968,ANSI Z35.2-1968,§ 1926.200 Accident prevention signs and tags.
+29,1926,1926.200,ANSI,1968,ANSI Z35.2-1968,§ 1926.200 Accident prevention signs and tags.
+29,1926,1926.6,ANSI,1953,ANSI B15.1-1953,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1957,ANSI B20.1-1957,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1960,ANSI A17.2-1960,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1961,ANSI O1.1-1961,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1963,ANSI A10.4-1963,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1965,ANSI A11.1-1965,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1965,ANSI A17.1-1965,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1965,ANSI A17.2a-1965,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1967,ANSI A17.1a-1967,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1967,ANSI A17.2b-1967,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1967,ANSI Z49.1-1967,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1967,ANSI Z53.1-1967,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1968,ANSI A17.1b-1968,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1968,ANSI B30.5-1968,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1968,ANSI Z35.1-1968,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1968,ANSI Z35.2-1968,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1969,ANSI A10.5-1969,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1969,ANSI A17.1c-1969,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1969,ANSI A92.2-1969,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ANSI,1969,ANSI B56.1-1969,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ASTM,1958,ASTM D323-1958,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ASTM,1968,ASTM A370-1968,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ASTM,1969,ASTM D56-1969,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,ASTM,1969,ASTM D93-1969,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,NFPA,1966,NFPA 385-1966,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,NFPA,1969,NFPA 13-1969,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,NFPA,1969,NFPA 251-1969,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,NFPA,1969,NFPA 30-1969,§ 1926.6 Incorporation by reference.
+29,1926,1926.6,SAE,1969,SAE J386-1969,§ 1926.6 Incorporation by reference.
+29,1928,1928.53,SAE,1963,SAE standard J674-1963,§ 1928.53 Protective enclosures for wheel-type agricultural tractors-test proced
+30,56,56.5005,ANSI,1969,ANSI Z88.2-1969,§ 56.5005 Control of exposure to airborne contaminants.
+30,56,56.5005,ANSI,1969,ANSI Z88.2-1969,§ 56.5005 Control of exposure to airborne contaminants.
+30,57,57.5005,ANSI,1969,ANSI Z88.2-1969,§ 57.5005 Control of exposure to airborne contaminants.
+30,57,57.5005,ANSI,1969,ANSI Z88.2-1969,§ 57.5005 Control of exposure to airborne contaminants.
+30,75,75.1103-2,NFPA,1967,NFPA No. 72A-1967,§ 75.1103-2 Automatic fire sensors; approved components; installation requiremen
+40,60,60.17,ASME,1964,ASME PTC 4.1-1964,§ 60.17 Incorporations by reference.
+40,61,61.18,ANSI,1969,ANSI N13.1-1969,§ 61.18 Incorporations by reference.
+40,62,62.15265,ASME,1964,ASME PTC 4.1-1964,§ 62.15265 How do I monitor the load of my municipal waste combustion unit?
+42,51c,51c.503,ANSI,1961,ANSI A117.1-1961,§ 51c.503 Application.
+46,108,108.497,ANSI,1969,ANSI standard Z-89.1-1969,§ 108.497 Fireman's outfits.
+49,571,571.108,SAE,1963,SAE Recommended Practice J602-1963,"§ 571.108 Standard No. 108; Lamps, reflective devices, and associated equipment."
+49,571,571.5,SAE,1963,SAE Recommended Practice J602-1963,§ 571.5 Matter incorporated by reference.

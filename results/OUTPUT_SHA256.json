@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "release": "1.0.0",
+  "files": [
+    {
+      "file": "b4_ibr_522a_typos.csv",
+      "bytes": 2831,
+      "sha256": "686bcb4210cb479604ee96c560e2abb27a56215ea4dcc571816cb66b25f305e7"
+    },
+    {
+      "file": "b4_ibr_552_without_sub_a.csv",
+      "bytes": 2835,
+      "sha256": "7bdbba7e51e8103fcbe3cb232ba4914effdb467b5f2e03a0eeb919b10d2e144c"
+    },
+    {
+      "file": "b4_ibr_dynamic_candidates.csv",
+      "bytes": 5165,
+      "sha256": "243fb85720fc9ac4967f43b0fde85d1e89876af67f67ee41d10aa5ce8fa10ef4"
+    },
+    {
+      "file": "b4_ibr_missing_552a_part_wide.csv",
+      "bytes": 133331,
+      "sha256": "c1b22fd745f24d71fface97ca786f3b38472c877936e5b780a234f4b104863c7"
+    },
+    {
+      "file": "b4_ibr_pre1970_sdo_editions.csv",
+      "bytes": 13399,
+      "sha256": "3b7573ccfa752978c98ab7af28b1c3512318ee0b972e748f49074c2b6edc7fda"
+    },
+    {
+      "file": "b4_legacy_gpo_access_urls.csv",
+      "bytes": 2549,
+      "sha256": "0b205428069a13e405fc456efe88c25346a752b0d973299f4e25e8fbc4de9caa"
+    },
+    {
+      "file": "b4_summary.json",
+      "bytes": 2751,
+      "sha256": "761555b43015d4d6a44a7564a8032dc9c5548bc7ff1824621fdc7fc8e02ff21e"
+    }
+  ]
+}

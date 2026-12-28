@@ -1,8 +1,10 @@
 # US-Federal-Code-IBR-Audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25703372.svg)](https://doi.org/10.5281/zenodo.25703372)
+
 > Deterministic, `PYTHONHASHSEED`-invariant `1 CFR Part 51` Incorporation by Reference (IBR) and legacy GPO Access URL audit across all 49 active titles of the eCFR (`227,294` sections, current through `2026-12-22`).
 
-*Release status:* Local `v1.0.0` package (not yet published on GitHub or Zenodo). Reuses `scripts/audit_common.py` and `intermediate/ecfr_index.sqlite` from `US-Federal-Code-CrossRef-Audit` `v1.0.0` (`10.5281/zenodo.25702980`) and the SHA-256-verified raw snapshots from `US-Federal-Code-CFR-Authority-Audit` `v1.0.0` (`10.5281/zenodo.25701965`).
+*Release status:* `v1.0.0` published on GitHub and archived on Zenodo ([`10.5281/zenodo.25703372`](https://doi.org/10.5281/zenodo.25703372); concept DOI `10.5281/zenodo.25703371`). Reuses `scripts/audit_common.py` and `intermediate/ecfr_index.sqlite` from `US-Federal-Code-CrossRef-Audit` `v1.0.0` (`10.5281/zenodo.25702980`) and the SHA-256-verified raw snapshots from `US-Federal-Code-CFR-Authority-Audit` `v1.0.0` (`10.5281/zenodo.25701965`).
 
 ## Verified Findings (`v1.0.0`)
 
